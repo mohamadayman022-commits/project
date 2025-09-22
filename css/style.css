@@ -1,0 +1,1181 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    height: 6500px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* section1 */
+
+.home {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    
+        
+}
+.home-background {
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+}
+
+.home-background  img {
+    width: 100%;
+    height: 100%;
+
+}
+.home-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.4 );
+}
+
+.home-content {
+    
+    color: rgb(255, 255, 255);
+    height: 40%;
+    width: 60%;
+    text-align: center;
+
+    /* hero img */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+    
+}
+.home-title {
+    font-size: 60px;
+    text-transform: uppercase;
+
+}
+.home-p {
+    margin: 15px  0px;
+}
+.home-btn {
+    width: 130px;
+    height: 45px;
+    border-radius: 5px;
+    border: 0;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+.home-btn:hover {
+    opacity: 0.5;
+}
+.home-btn2 {
+    background-color: gold;
+}
+
+/* header */
+
+.home-header {
+    width: 100%;
+    height: 44px;
+    background-color: rgba(255, 217, 0, 0.5);
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    
+        
+}
+.home-header  i {
+    font-size: 30px;
+    color: white;
+    margin-left: 30px;
+    margin-top: 6px;
+    float: left;
+    position: absolute;
+
+
+}
+
+.header-search {
+    float: left;
+    width: 250px;
+    height: 30px;
+    margin-top: 3px;
+    margin-left: 57px;
+    border-radius: 20px;
+    
+    position: relative;
+}
+
+.search-i {
+    position: absolute;
+    margin-left: 95px;
+    margin-top: 6px;
+
+}
+.search-i  i {    
+    font-size: 18px;
+    color: black;    
+    
+    
+}
+.header-links {
+    list-style: none;
+    float: right;
+    margin: 11px  50px;
+    font-size: 18px;
+    text-transform: capitalize;
+    
+
+}
+.header-links  li {
+    display: inline-block;
+    color: white;
+    margin-left: 30px;
+    position: relative;
+
+}
+.header-links  li  a {
+    text-decoration: none;
+    color: white;
+}
+
+.header-links  li::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 3px;
+    top: 22px;
+    left: 0;
+    
+    opacity: 0;
+    background-color: goldenrod;
+    
+}
+.header-links  li:hover::after {
+    width: 100%;
+    height: 3px;
+    opacity: 1;
+    transition: 1s;
+    
+}
+
+
+.header-blog-options {
+    width: 150px;
+    height: 170px;
+    background-color: white;
+    text-align: center;
+    position: absolute;
+    border-radius: 20px;
+    margin-top: 5px;
+    visibility: hidden;
+}
+
+.header-blog {
+    position: relative;
+    
+}
+
+.header-blog:hover  .header-blog-options {
+    visibility: visible;
+
+}
+
+.header-blog-options   p {
+    margin: 25px  0px;
+    font-size: 18px;
+    position: relative;
+}
+.header-blog-options  p  a {
+    color: rgb(172, 150, 27);
+}
+.header-blog-options  p::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 3px;
+    top: 22px;
+    left: 0;
+    
+    opacity: 0;
+    background-color: goldenrod;
+}
+.header-blog-options p:hover::after {
+    width: 80%;
+    height: 3px;
+    opacity: 1;
+    transition: 0.5s;
+}
+
+
+/* section2 */
+
+.welcome {
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    position: relative;
+}
+
+.welcome-title {
+    text-align: center;
+    padding-top: 80px;
+    font-size: 40px;
+    text-transform: capitalize;
+}
+
+.welcome-title-hr {
+    width: 120px;
+    height: 4px;
+    background-color: goldenrod;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.welcome-parent {
+    width: 80%;
+    height: 35%;
+    
+    /* position: relative; */
+    margin: auto;
+    margin-top: 100px;
+}
+
+.welcome-div {
+    width: 27.5%;
+    height: 100%;
+    background-color: white;
+    border: 2px solid goldenrod;
+    border-radius: 30px;
+    float: left;
+    text-align: center;
+    position: relative;
+}
+.welcome-div2 {
+    margin: 0px  8.7%;
+}
+
+.welcome-div  i {
+    font-size: 30px;
+    color: goldenrod;
+    margin: 16px  0px;
+}
+.welcome-div-title {
+    text-transform: capitalize;
+    margin: 16px  0px;
+    /* z-index: 1; */
+}
+.welcome-div-p {
+    text-transform: capitalize;
+    margin: 16px  0px;
+    font-size: 14px;
+    color: gray;
+}
+.welcome-div-link {
+    color: goldenrod;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+.welcome-div:hover  .welcome-div-title {
+    color: gray;
+    /* z-index: 3; */
+    
+}
+.welcome-div:hover  .welcome-div-p {
+    color: black;
+    /* z-index: 3; */
+}
+
+.welcome-div::after {
+    position: absolute;
+    content: "";
+
+    width: 0;
+    height: 0;
+    border-radius: 30px;
+
+    top: 0;
+    left: 0;
+
+    opacity: 0;
+    background-color: rgba(218, 165, 32,0.5);
+    
+}
+.welcome-div:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+    
+}
+
+
+/* section3 */
+
+.cars {
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(212, 192, 77, 0.412);
+    position: relative;
+    
+    
+}
+.cars-title {
+    text-align: center;
+    font-size: 40px;
+    text-transform: capitalize;
+    padding-top: 60px;
+      
+}
+.cars-title-hr {
+    width: 120px;
+    height: 4px;
+    background-color: goldenrod;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.cars-parent {
+    width: 70%;
+    height: 65%;
+
+    margin: auto;
+    margin-top: 50px;
+}
+.cars-imgs {
+    width: 30%;
+    height: 47%;
+    float: left;
+    position: relative;
+
+
+}
+
+.cars-car2 {
+    margin:  0px  5%;
+
+}
+.cars-down {
+    margin-top: 2.5%;
+}
+
+.cars-car5 {
+    margin:  0px  5%;
+    margin-top: 2.5%;
+}
+
+.cars-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7 );
+    visibility: hidden;
+
+}
+.cars-content {
+    margin: auto;
+    text-align: center;
+    visibility: hidden;
+
+}
+
+.cars-imgs  h3 {
+    text-transform: uppercase;
+    font-size: 30px;
+    margin: 25px  0px;
+    color: gray;
+
+}
+.cars-imgs  p {
+    text-transform: capitalize;
+    margin: 25px  0px;
+    font-size: 18px;
+    color: white;
+}
+.cars-content  i {
+    font-size: 21px;
+    width: 37px;
+    height: 30px;
+    padding-top: 5px;
+    background-color: white;
+    color: gray;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.cars-imgs:hover  .cars-content {
+    visibility: visible;
+}
+.cars-imgs:hover  .cars-overlay {
+    visibility: visible;
+}
+
+
+/* section4 */
+
+.offers {
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    position: relative;
+}
+
+.offers-title {
+    text-align: center;
+    padding-top: 60px;
+    text-transform: capitalize;
+    font-size: 40px;
+}
+.offers-title-hr {
+    width: 120px;
+    height: 4px;
+    background-color: goldenrod;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.offers-parent {
+    margin: auto;
+    width: 80%;
+    height: 75%;
+    margin-top: 20px;
+    
+}
+
+.offers-div {
+    width: 30%;
+    height: 43%;
+    border: 2px  solid  gold;
+    border-radius: 30px;
+    background-color: white;
+    position: relative;
+    float: left;
+}
+
+.offers-div2 {
+    margin: 0px  5%;
+}
+.offers-down {
+    margin-top: 4%;
+}
+.offers-div5 {
+    margin: 0px  5%;
+    margin-top: 4%;
+}
+
+.offers-div  i {
+    font-size: 35px;
+    color: gold;
+    margin: 30px  15px;
+    cursor: pointer;
+    
+
+}
+.offers-content {
+    
+    margin-left: 60px;
+    margin-top: -60px;
+
+}
+.offers-content  h2 {
+    font-size: 25px;
+    text-transform: capitalize;
+}
+.offers-content  p {
+    color: gray;
+    font-size: 15px;
+    margin: 10px   0px;
+}
+.offers-div:hover  .offers-content  h2 {
+    color: gold;
+}
+.offers-div:hover  .offers-content  p {
+    color: black;
+}
+
+.offers-div::after {
+    position: absolute;
+    content: "";
+
+    width: 0;
+    height: 0;
+    border-radius: 30px;
+
+    top: 0;
+    left: 0;
+
+    opacity: 0;
+    background-color: rgba(218, 165, 32,0.5);
+
+}
+.offers-div:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+}
+
+
+
+/* section5 */
+
+.choose {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+    /* position: relative; */
+}
+
+.choose-parent {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    
+}
+.choose-content {
+    width: 50%;
+    height: 100%;
+    
+    float: left;
+    
+}
+.choose-title {
+    padding-top: 25%;
+    font-size: 40px;
+    text-transform: capitalize;
+}
+.choose-title-hr {
+    width: 100px;
+    height: 4px;
+    background-color: goldenrod;
+    
+    margin-top: 10px;
+}
+.choose-p {
+    margin: 40px  0px;
+    color: rgb(168, 168, 168);
+}
+.choose-list {
+    margin-left: px;
+    list-style: none;
+    color: gray;
+}
+.choose-list  li {
+    margin: 30px  0px;
+}
+.choose-list  li  i {
+    color: gold;
+    font-size: 23px;
+}
+
+
+
+.choose-contenair-img {
+    width: 35%;
+    height: 80%;
+    
+    float: right;
+    margin: 7%  0px;
+    position: relative;
+    
+
+}
+.choose-img {
+    width: 100%;
+    height: 90%;
+    background-image: url(../images/lance-asper-dxJ80oNvnhE-unsplash.jpg);
+    background-size: cover;
+
+}
+
+.choose-choices {
+    margin: auto;
+    margin-top: 10px;
+    
+    width: 35%;
+    height: 5%;
+}
+.choose-circle {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    float: left;
+    background-color: gray;
+    margin: 0px  10px;
+}
+.choose-circle1 {
+    background-color: gold;
+}
+.choose-circle:hover {
+    background-color: gold;
+}
+
+
+
+/* section6 */
+
+.users {
+    width: 100%;
+    height: 80vh;
+    background-color: rgb(255, 255, 255);
+    /* border: 1px  solid  black; */
+    
+}
+.users-background {
+    
+    width: 100%;
+    height: 80%;
+    margin-top: 3%;
+
+    background-image: url(../images/849_Testarossa_AF_16x9_01.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+     
+    position: relative;
+}
+
+.users-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0 ,0.4);
+   
+}
+.users-contenair {
+
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    
+    position: relative;
+    
+    
+}
+    
+.users-properties {
+    width: 100%;
+    height: 30%;
+    
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+}
+
+.users-properties  div {
+    
+    
+    width: 16%;
+    height: 100%;
+    float: left; 
+    text-align: center;
+    
+}
+.users-content-2 {
+    margin: 0px  12%;
+}
+.users-content-4 {
+    margin-left: 12%;
+    
+}
+
+.users-properties  div  i {
+    font-size: 60px;
+    color: azure;
+    margin: 10px  0px;  
+      
+}
+
+.users-properties  div h2 {
+    font-size: 26px;
+    color: white;
+}
+
+.users-properties  div p {
+    color: white;
+    font-size: 22px;
+    margin: 5px  0px;
+}
+
+
+/* section7 */
+
+.pricing {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+
+}
+.pricing-title {
+    text-align: center;
+    padding-top: 30px;
+    text-transform: capitalize;
+    font-size: 40px;
+}
+.pricing-title-hr {
+    width: 120px;
+    height: 4px;
+    background-color: goldenrod;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.pricing-parent {
+    width: 70%;
+    height: 70%;
+    margin: auto;
+    margin-top: 50px;
+    
+}
+
+.pricing-div {
+    width: 30%;
+    height: 100%;
+    margin: auto;
+    float: left;
+    border: 2px  solid  gold;
+    border-radius: 20px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+}
+
+.pricing-div2 {
+    margin: 0px  5%;
+}
+
+.pricing-div  h2 {
+    margin: 30px  0px;
+    text-transform: capitalize;
+}
+.pricing-div-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: auto;
+    text-align: center;
+    border: 3px solid gold;
+
+}
+.pricing-div-circle  h3 {
+    font-size: 35px;
+    padding-top: 30px;
+}
+.pricing-div  p {
+    font-size: 18px;
+    /* padding: 10px  0px; */
+    padding-top: 25px;
+}
+.pricing-div  button {
+    margin-top: 20px;
+    width: 150px;
+    height: 32px;
+    font-size: 15px;
+    border: 2px  solid gold;
+    border-radius: 10px;
+}
+
+.pricing-div::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    border-radius: 20px;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    background-color: rgba(218, 165, 32,0.5);
+
+}
+.pricing-div:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+}
+
+
+
+/* section8 */
+
+.owner {
+    width: 100%;
+    height: 70vh;
+    
+    
+}
+.owner-background {
+    width: 100%;
+    height: 90%;
+    margin-top: 70px;
+    margin-bottom: 70px;
+
+    background-image: url(../images/ferrari-logo.png);
+    background-size: cover;
+    background-attachment: fixed;
+     
+    position: relative;
+}
+.owner-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0 ,0.5);
+}
+.owner-contenair {
+    width: 65%;
+    margin: auto;  
+    
+}
+.owner-parent {  
+    width: 100%; 
+    height: 100%;
+    position: relative;
+}
+.owner-properties {
+    width: 100%;
+    height: 50%;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.owner-content {
+    width: 45%;
+    height: 100%;
+    
+    float: left;
+    position: relative;
+}
+.owner-content-2 {
+    margin-left: 10%;
+}
+
+
+.owner-img {
+    padding: 10px  20px;
+    float: left;
+    height: auto;
+
+}
+.owner-img  img {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+}
+
+.owner-name {
+    float: left;
+    padding-top: 20px;
+    height: 60%;
+    width: 60%;
+    
+}
+.owner-name-title {
+
+    color: white;
+    font-size: 30px;
+}
+.owner-name-p {
+    color: red;
+    text-transform: lowercase;
+    padding-top: 10px;
+    font-size: 19px;
+
+}
+.owner-info {
+    width: 100%;
+    padding-left: 20px;
+}
+.owner-content-p {
+    color: beige;
+    font-size: 17px;
+    
+}
+
+
+/* section9 */
+
+.team {
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+
+.team-title {
+    text-align: center;
+    padding-top: 70px;
+    text-transform: capitalize;
+    font-size: 40px;
+}
+.team-title-hr {
+    width: 100px;
+    height: 4px;
+    background-color: gray;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.team-container {
+    width: 80%;
+    margin: auto;   
+    
+}
+.team-parent {
+    margin-top: 60px;
+}
+.team-content {
+    float: left;
+    width: 30%;
+    padding: 20px  15px;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+
+    background-color: rgb(215, 215, 218);
+}
+.team-content-2 {
+    margin: 0px  5%;
+}
+
+.team-img {
+    width: 85%;
+    height: 200px;
+    margin: auto;
+    position: relative;
+}
+
+.team-img  img {
+    width: 100%;
+    height: 100%;
+    
+}
+
+.team-icons {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0 ,0.7);
+    visibility: hidden;
+}
+.team-content:hover  .team-icon {
+    visibility: visible;
+}
+
+.team-icons  a  {
+    display: block;
+    width: 35px;
+    height: 35px;
+    background-color: aqua;
+    color: white;
+    margin-left: auto; 
+
+}
+.team-icons  a  i {
+    line-height: 35px;
+}
+
+.team-info-title {
+    margin: 15px  0px;
+    text-transform: capitalize;
+    color: rgb(5, 194, 194);
+}
+.team-info-p {
+    text-transform: uppercase;
+    color: black;
+}
+
+.team-content:hover  .team-info-title {
+    color: white;
+}
+.team-content:hover  .team-info-p {
+    color: rgb(7, 184, 184);
+}
+
+.team-content::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    background-color: rgb(0, 255, 255 ,0.5);
+}
+.team-content:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+}
+
+
+/* section10 */
+
+.news {
+    width: 100%;
+    height: 100vh;
+    
+}
+.news-title {
+    text-align: center;
+    padding-top: 20px;
+    text-transform: capitalize;
+    font-size: 40px;
+}
+.news-title-hr {
+    width: 100px;
+    height: 4px;
+    background-color: gray;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.news-container {
+    width: 80%;
+    margin: auto;
+}
+.news-parent {
+    margin-top: 50px;
+}
+.news-content {
+    width: 30%;
+    float: left;
+    border: 2px  solid  aqua;
+    text-align: center;
+    padding: 15px  0px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.news-content-2 {
+    margin: 0px  5%;
+}
+
+.news-img {  
+    width: 80%;
+    height: 230px;
+    margin: auto;
+    
+}
+.news-img  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+.news-icons {
+    margin: 20px  0px;
+}
+.news-about {
+    list-style: none;
+}
+.news-about  li {
+    display: inline-block;
+    margin: 0px  5px;
+    
+}
+.news-about  li  a {
+    color: rgb(8, 184, 184);
+}
+
+.news-info-title {
+    text-transform: capitalize;
+    font-size: 20px;
+    color: black;
+}
+.news-info-p {
+    margin: 25px  0px;
+    color: rgb(112, 112, 112);
+}
+.news-info  a {
+    color: rgb(6, 187, 187);
+    text-decoration: none;
+}
+
+.news-content:hover  .news-info-title {
+    color: rgb(6, 187, 187);
+}
+.news-content:hover  .news-info-p {
+    color: black;
+}
+
+.news-content::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    background-color: rgb(0, 255, 255 ,0.5);
+}
+.news-content:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+}
+
+
+/* section11 */
+
+.end {
+    width: 100%;
+    height: 50vh;
+    background-color: rgba(161, 161, 161, 0.608);
+    margin-top: 100px;
+}
+.end-container {
+    width: 30%;
+    margin: auto;
+    
+}
+.end-content {
+    height: 100%;
+    text-align: center;
+    
+    
+}
+.end-img {
+    width: 60%;
+    height: 220px;
+    margin: auto;
+    padding: 15px  0px;
+    
+}
+.end-img  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.end-icons  i {
+    padding-top: 12px;
+    font-size: 30px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    color: white;
+    background-color: rgba(9, 193, 193, 0.694);
+}
+.end-icons  i:hover{
+    background-color: rgb(0, 158, 158);
+}
+.end-p {
+    margin-top: 10px;
+    color: black;
+}
